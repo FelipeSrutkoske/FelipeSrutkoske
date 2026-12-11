@@ -7,7 +7,7 @@
 <rect width="1100" height="456" rx="26" fill="url(#bg)"/>
 <text x="40" y="35" fill="#79f6d9" text-anchor="start" font-size="22" class="mono">❯ git activity</text>
 <text x="1060" y="35" fill="#c2bbdf" text-anchor="end" font-size="18" class="mono">Dec 07, 2025 – Dec 11, 2026</text>
-<text x="145" y="93" fill="#bf9cff" text-anchor="middle" font-size="43" font-weight="bold">182</text>
+<text x="145" y="93" fill="#bf9cff" text-anchor="middle" font-size="43" font-weight="bold">183</text>
 <text x="145" y="123" fill="#f9f7ff" text-anchor="middle" font-size="19" >Contributions</text>
 <path d="M280 58v64" stroke="#494068"/>
 <text x="415" y="93" fill="#79f6d9" text-anchor="middle" font-size="43" font-weight="bold">165</text>
@@ -335,7 +335,7 @@
 <g transform="translate(917.5 292.0)" fill="#c89bff"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -31)"/><path d="M-10 15v-31h16v31zM6 15v-31l10 -15v31z"/><path d="M-10 15v-31h16v31z" fill="#0b0823" opacity=".28"/><path d="M6 15v-31l10 -15v31z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(935.0 292.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(952.5 292.0)" fill="#6741ad"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -16)"/><path d="M-10 15v-16h16v16zM6 15v-16l10 -15v16z"/><path d="M-10 15v-16h16v16z" fill="#0b0823" opacity=".28"/><path d="M6 15v-16l10 -15v16z" fill="#0b0823" opacity=".57"/></g>
-<g transform="translate(970.0 292.0)" fill="#c89bff"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -31)"/><path d="M-10 15v-31h16v31zM6 15v-31l10 -15v31z"/><path d="M-10 15v-31h16v31z" fill="#0b0823" opacity=".28"/><path d="M6 15v-31l10 -15v31z" fill="#0b0823" opacity=".57"/></g>
+<g transform="translate(970.0 292.0)" fill="#c89bff"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -34)"/><path d="M-10 15v-34h16v34zM6 15v-34l10 -15v34z"/><path d="M-10 15v-34h16v34z" fill="#0b0823" opacity=".28"/><path d="M6 15v-34l10 -15v34z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(49.0 309.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(66.5 309.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(84.0 309.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>

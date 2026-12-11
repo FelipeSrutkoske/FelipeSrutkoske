@@ -1,14 +1,12 @@
 <img src="./assets/night.svg" width="100%" alt="Felipe Srutkoske — Software Engineer" />
 
-<p align="center">
-  <a href="https://felipesrutkoske.dev"><img src="./assets/portfolio.svg" width="28%" alt="Portfolio"/></a> &nbsp;
-  <a href="https://www.linkedin.com/in/felipesrutkoske/"><img src="./assets/linkedin.svg" width="28%" alt="LinkedIn"/></a> &nbsp;
-  <a href="mailto:srutkoske.felipe@gmail.com"><img src="./assets/email.svg" width="28%" alt="Email"/></a> &nbsp;
-</p>
+<p align="center"><a href="https://felipesrutkoske.dev"><img src="./assets/portfolio.svg" width="33%" alt="Portfolio"/></a><a href="https://www.linkedin.com/in/felipesrutkoske/"><img src="./assets/linkedin.svg" width="34%" alt="LinkedIn"/></a><a href="mailto:srutkoske.felipe@gmail.com"><img src="./assets/email.svg" width="33%" alt="Email"/></a></p>
 
-<p align="center"><strong>Open to backend &amp; full-stack roles</strong> · Campo Mourão, Brazil</p>
+<a href="mailto:srutkoske.felipe@gmail.com"><img src="./assets/status.svg" width="100%" alt="Open to work · Backend and full-stack roles · Campo Mourão, Brazil"/></a>
 
 <a href="https://github.com/FelipeSrutkoske/TCC_TrackIt/commits/"><img src="./assets/activity.svg" width="100%" alt="Public contributions by day, public commits, current and best streaks, and the TrackIt commit graph"/></a>
+
+<img src="./assets/stack.svg" width="100%" alt="Tech stack · Go, TypeScript, Rust, Node.js, NestJS, React, Next.js, PostgreSQL, Redis, Docker, Linux, Git"/>
 
 ## `~/projects` &nbsp; Selected builds
 

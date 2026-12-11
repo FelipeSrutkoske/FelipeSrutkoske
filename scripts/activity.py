@@ -55,12 +55,12 @@ for d in sorted(days,key=lambda d: ((d.weekday()+1)%7,d)):
     row=(d.weekday()+1)%7
     col=((d-start).days+(start.weekday()+1)%7)//7
     x=115+17.5*col-11*row
-    y=318+17*row-0.83*col
+    y=309+17*row
     h=3+round(math.sqrt(n/max(max(values),1))*73)
     color=palette[min(4,(n>0)+(n>=2)+(n>=4)+(n>=7))]
-    add(f'<g transform="translate({x:.1f} {y:.1f})" fill="{color}"><path d="M0 0l16 -1 -10 15 -16 1z" transform="translate(0 -{h})"/><path d="M-10 15v-{h}l16 -1v{h}zM6 14v-{h}l10 -15v{h}z"/><path d="M-10 15v-{h}l16 -1v{h}z" fill="#0b0823" opacity=".28"/><path d="M6 14v-{h}l10 -15v{h}z" fill="#0b0823" opacity=".57"/></g>')
+    add(f'<g transform="translate({x:.1f} {y:.1f})" fill="{color}"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -{h})"/><path d="M-10 15v-{h}h16v{h}zM6 15v-{h}l10 -15v{h}z"/><path d="M-10 15v-{h}h16v{h}z" fill="#0b0823" opacity=".28"/><path d="M6 15v-{h}l10 -15v{h}z" fill="#0b0823" opacity=".57"/></g>')
     if d.day<=7 and row==6 and 1<col<52:
-        text(x,y+46,d.strftime("%b"),18,gray)
+        text(x,y+49,d.strftime("%b"),18,gray)
 add('<path d="M40 489H1060" stroke="#494068"/>')
 text(40,528,"❯ git log --graph",24,mint,"start",'class="mono"')
 text(1060,528,f"TrackIt  /  {len(history)} commits",21,gray,"end",'class="mono"')

@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 310" width="540" height="310">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 248" width="540" height="248">
  <defs><radialGradient id="light" cx="82%" cy="20%" r="76%"><stop stop-color="#144545"/><stop offset="1" stop-color="#101127"/></radialGradient>
  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#86fadd" opacity=".22"/></pattern></defs>
- <rect x="1" y="1" width="538" height="308" rx="24" fill="url(#light)" stroke="#144545" stroke-width="2"/>
- <rect x="285" y="5" width="240" height="140" rx="22" fill="url(#dots)"/>
- <g transform="translate(354 8)"><ellipse cx="70" cy="104" rx="52" ry="22" fill="#207565" stroke="#89ffe1" stroke-width="4"/><ellipse cx="70" cy="88" rx="52" ry="22" fill="#207565" stroke="#89ffe1" stroke-width="4"/><ellipse cx="70" cy="72" rx="52" ry="22" fill="#207565" stroke="#89ffe1" stroke-width="4"/><ellipse cx="70" cy="56" rx="52" ry="22" fill="#207565" stroke="#89ffe1" stroke-width="4"/><ellipse cx="70" cy="53" rx="52" ry="22" fill="#86fadd"/><path d="M45 53l25-12 25 12-25 12z" fill="#136151"/></g>
- <g font-family="Arial,sans-serif"><text x="30" y="66" font-size="48" font-weight="bold" fill="#86fadd">Skatt</text>
+ <rect x="1" y="1" width="538" height="246" rx="24" fill="url(#light)" stroke="#144545" stroke-width="2"/>
+ <rect x="285" y="5" width="240" height="104" rx="22" fill="url(#dots)"/>
+ <g transform="translate(373 5) scale(.75)"><ellipse cx="70" cy="104" rx="52" ry="22" fill="#207565" stroke="#89ffe1" stroke-width="4"/><ellipse cx="70" cy="88" rx="52" ry="22" fill="#207565" stroke="#89ffe1" stroke-width="4"/><ellipse cx="70" cy="72" rx="52" ry="22" fill="#207565" stroke="#89ffe1" stroke-width="4"/><ellipse cx="70" cy="56" rx="52" ry="22" fill="#207565" stroke="#89ffe1" stroke-width="4"/><ellipse cx="70" cy="53" rx="52" ry="22" fill="#86fadd"/><path d="M45 53l25-12 25 12-25 12z" fill="#136151"/></g>
+ <g font-family="Arial,sans-serif"><text x="30" y="52" font-size="39" font-weight="bold" fill="#86fadd">Skatt</text>
  <path d="M487 44l20-20h-17m17 0v17" fill="none" stroke="#86fadd" stroke-width="3"/>
- <text x="32" y="109" font-size="26" fill="#fff" font-weight="bold">Local finance</text>
- <g font-size="25" fill="#d7d5ee"><text x="32" y="179">Split shared card bills down to the</text><text x="32" y="213">last cent, even across installments.</text></g></g>
- <rect x="30" y="245" rx="10" width="480" height="44" fill="#144545" opacity=".65"/>
- <text x="46" y="275" font-size="22" font-family="monospace" fill="#86fadd" xml:space="preserve">Go   /   SQLite   /   React</text></svg>
+ <text x="32" y="88" font-size="23" fill="#fff" font-weight="bold">Local finance</text>
+ <g font-size="22" fill="#d7d5ee"><text x="32" y="138">Split shared card bills down to the</text><text x="32" y="166">last cent, even across installments.</text></g></g>
+ <rect x="30" y="191" rx="10" width="480" height="38" fill="#144545" opacity=".65"/>
+ <text x="46" y="217" font-size="22" font-family="monospace" fill="#86fadd" xml:space="preserve">Go   /   SQLite   /   React</text></svg>

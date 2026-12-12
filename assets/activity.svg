@@ -6,14 +6,14 @@
 @media(prefers-reduced-motion:no-preference){.latest{animation:beat 1.8s infinite alternate}@keyframes beat{to{opacity:.25}}}</style></defs>
 <rect width="1100" height="456" rx="26" fill="url(#bg)"/>
 <text x="40" y="35" fill="#79f6d9" text-anchor="start" font-size="22" class="mono">❯ git activity</text>
-<text x="1060" y="35" fill="#c2bbdf" text-anchor="end" font-size="18" class="mono">Dec 07, 2025 – Dec 11, 2026</text>
+<text x="1060" y="35" fill="#c2bbdf" text-anchor="end" font-size="18" class="mono">Dec 07, 2025 – Dec 12, 2026</text>
 <text x="145" y="93" fill="#bf9cff" text-anchor="middle" font-size="43" font-weight="bold">183</text>
 <text x="145" y="123" fill="#f9f7ff" text-anchor="middle" font-size="19" >Contributions</text>
 <path d="M280 58v64" stroke="#494068"/>
-<text x="415" y="93" fill="#79f6d9" text-anchor="middle" font-size="43" font-weight="bold">165</text>
+<text x="415" y="93" fill="#79f6d9" text-anchor="middle" font-size="43" font-weight="bold">166</text>
 <text x="415" y="123" fill="#f9f7ff" text-anchor="middle" font-size="19" >Public commits</text>
 <path d="M550 58v64" stroke="#494068"/>
-<text x="685" y="93" fill="#fa91ca" text-anchor="middle" font-size="43" font-weight="bold">1</text>
+<text x="685" y="93" fill="#fa91ca" text-anchor="middle" font-size="43" font-weight="bold">0</text>
 <text x="685" y="123" fill="#f9f7ff" text-anchor="middle" font-size="19" >Current streak · days</text>
 <path d="M820 58v64" stroke="#494068"/>
 <text x="955" y="93" fill="#bf9cff" text-anchor="middle" font-size="43" font-weight="bold">6</text>
@@ -400,6 +400,7 @@
 <g transform="translate(924.0 309.0)" fill="#9565ef"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -21)"/><path d="M-10 15v-21h16v21zM6 15v-21l10 -15v21z"/><path d="M-10 15v-21h16v21z" fill="#0b0823" opacity=".28"/><path d="M6 15v-21l10 -15v21z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(941.5 309.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>
 <text x="941.5" y="350" fill="#c2bbdf" text-anchor="middle" font-size="18" >Dec</text>
+<g transform="translate(959.0 309.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>
 <path d="M40 364H1060" stroke="#494068"/>
 <text x="40" y="392" fill="#79f6d9" text-anchor="start" font-size="21" class="mono">❯ git log --graph</text>
 <text x="1060" y="392" fill="#c2bbdf" text-anchor="end" font-size="18" class="mono">TrackIt  /  42 commits</text>

@@ -1,4 +1,4 @@
-"""Render the public GitHub contribution calendar and TrackIt commit graph."""
+"""Render GitHub’s public contribution calendar, commit search count, and TrackIt history."""
 from datetime import date, timedelta
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -24,6 +24,8 @@ assert len(days) == (end-start).days+1 >= 365
 values = [days[d] for d in sorted(days)]
 runs = [len(list(group)) for active, group in itertools.groupby(values, bool) if active]
 current = next((i for i,n in enumerate(reversed(values)) if not n),len(days))
+# GitHub commit search only indexes default branches. The public count also
+# excludes private repositories, even when their activity appears on the calendar.
 query = urlencode({"q": f"author:{user} is:public author-date:{start}..{end}", "per_page":1})
 result = api("search/commits?" + query)
 assert not result["incomplete_results"]
@@ -31,6 +33,8 @@ commits = result["total_count"]
 history = api(f"repos/{user}/TCC_TrackIt/commits?per_page=100")[:42]
 mint, purple, pink, white, gray = "#79f6d9","#bf9cff","#fa91ca","#f9f7ff","#c2bbdf"
 svg = ['''<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="456" viewBox="0 0 1100 456">
+<title>GitHub activity and TrackIt commit history</title>
+<desc>The commit count comes from GitHub search of public default branches. The calendar uses contributions visible on the public profile.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0e1024"/><stop offset=".55" stop-color="#201740"/><stop offset="1" stop-color="#0d1023"/></linearGradient>
 <linearGradient id="rim"><stop stop-color="#8e68e9"/><stop offset="1" stop-color="#70f4db"/></linearGradient>
@@ -42,7 +46,7 @@ def text(x,y,value,size,color=white,anchor="middle",style=""):
     add(f'<text x="{x}" y="{y}" fill="{color}" text-anchor="{anchor}" font-size="{size}" {style}>{value}</text>')
 text(40,35,"❯ git activity",22,mint,"start",'class="mono"')
 text(1060,35,f"{start:%b %d, %Y} – {end:%b %d, %Y}",18,gray,"end",'class="mono"')
-for i,(n,label,color) in enumerate([(sum(values),"Contributions",purple),(commits,"Public commits",mint),(current,"Current streak",pink),(max(runs,default=0),"Best streak",purple)]):
+for i,(n,label,color) in enumerate([(sum(values),"Contributions",purple),(commits,"Indexed public commits",mint),(current,"Current streak",pink),(max(runs,default=0),"Best streak",purple)]):
     x=145+270*i
     if i:
         add(f'<path d="M{x-135} 58v64" stroke="#494068"/>')
@@ -96,7 +100,20 @@ for i,c in enumerate(history):
         if k is None: continue
         u,v=pos(k)
         color=mint if y==v==415 else purple
-        add(f'<path d="M{x} {y} C{x-20} {y} {u+20} {v} {u} {v}" fill="none" stroke="{color}" stroke-width="4"/>')
+        if y == v:
+            path = f"M{x} {y} H{u}"
+        else:
+            # Keep long branches level. Change lanes beside the mainline endpoint.
+            direction = 1 if u > x else -1
+            bend = min(24, abs(u - x))
+            half = direction * bend / 2
+            if y == 415:
+                corner = x + direction * bend
+                path = f"M{x} {y} C{x+half} {y} {corner-half} {v} {corner} {v} H{u}"
+            else:
+                corner = u - direction * bend
+                path = f"M{x} {y} H{corner} C{corner+half} {y} {u-half} {v} {u} {v}"
+        add(f'<path d="{path}" fill="none" stroke="{color}" stroke-width="4"/>')
 for i,c in enumerate(history):
     x,y=pos(i)
     color=pink if len(c["parents"])>1 else mint if y==415 else purple

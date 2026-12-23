@@ -8,14 +8,14 @@
 @media(prefers-reduced-motion:no-preference){.latest{animation:beat 1.8s infinite alternate}@keyframes beat{to{opacity:.25}}}</style></defs>
 <rect width="1100" height="456" rx="26" fill="url(#bg)"/>
 <text x="40" y="35" fill="#79f6d9" text-anchor="start" font-size="22" class="mono">❯ git activity</text>
-<text x="1060" y="35" fill="#c2bbdf" text-anchor="end" font-size="18" class="mono">Dec 21, 2025 – Dec 22, 2026</text>
-<text x="145" y="93" fill="#bf9cff" text-anchor="middle" font-size="43" font-weight="bold">449</text>
+<text x="1060" y="35" fill="#c2bbdf" text-anchor="end" font-size="18" class="mono">Dec 21, 2025 – Dec 23, 2026</text>
+<text x="145" y="93" fill="#bf9cff" text-anchor="middle" font-size="43" font-weight="bold">450</text>
 <text x="145" y="123" fill="#f9f7ff" text-anchor="middle" font-size="19" >Contributions</text>
 <path d="M280 58v64" stroke="#494068"/>
 <text x="415" y="93" fill="#79f6d9" text-anchor="middle" font-size="43" font-weight="bold">168</text>
 <text x="415" y="123" fill="#f9f7ff" text-anchor="middle" font-size="19" >Indexed public commits</text>
 <path d="M550 58v64" stroke="#494068"/>
-<text x="685" y="93" fill="#fa91ca" text-anchor="middle" font-size="43" font-weight="bold">0</text>
+<text x="685" y="93" fill="#fa91ca" text-anchor="middle" font-size="43" font-weight="bold">1</text>
 <text x="685" y="123" fill="#f9f7ff" text-anchor="middle" font-size="19" >Current streak · days</text>
 <path d="M820 58v64" stroke="#494068"/>
 <text x="955" y="93" fill="#bf9cff" text-anchor="middle" font-size="43" font-weight="bold">7</text>
@@ -231,6 +231,7 @@
 <g transform="translate(939.5 258.0)" fill="#79f6d9"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -21)"/><path d="M-10 15v-21h16v21zM6 15v-21l10 -15v21z"/><path d="M-10 15v-21h16v21z" fill="#0b0823" opacity=".28"/><path d="M6 15v-21l10 -15v21z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(957.0 258.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(974.5 258.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>
+<g transform="translate(992.0 258.0)" fill="#6741ad"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -10)"/><path d="M-10 15v-10h16v10zM6 15v-10l10 -15v10z"/><path d="M-10 15v-10h16v10z" fill="#0b0823" opacity=".28"/><path d="M6 15v-10l10 -15v10z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(71.0 275.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(88.5 275.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>
 <g transform="translate(106.0 275.0)" fill="#352e58"><path d="M0 0h16l-10 15h-16z" transform="translate(0 -3)"/><path d="M-10 15v-3h16v3zM6 15v-3l10 -15v3z"/><path d="M-10 15v-3h16v3z" fill="#0b0823" opacity=".28"/><path d="M6 15v-3l10 -15v3z" fill="#0b0823" opacity=".57"/></g>

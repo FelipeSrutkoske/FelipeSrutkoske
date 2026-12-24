@@ -8,6 +8,9 @@ on:
     paths: ['scripts/activity.py', '.github/workflows/refresh.yml']
 permissions:
   contents: write
+concurrency:
+  group: refresh-profile-activity
+  cancel-in-progress: false
 jobs:
   render:
     runs-on: ubuntu-latest

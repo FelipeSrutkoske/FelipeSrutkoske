@@ -11,7 +11,7 @@
 ## `~/projects` &nbsp; Selected builds
 
 <p align="center">
-  <a href="https://github.com/FelipeSrutkoske/Skatt"><img src="./assets/skatt.svg" width="360" alt="Skatt — Local finance. Split shared card bills down to the last cent, even across installments. Go   /   SQLite   /   React"/></a>
+  <a href="https://github.com/FelipeSrutkoske/Havn"><img src="./assets/havn.svg" width="360" alt="Havn — Port manager. See which process owns a port and stop it right from the terminal. Go   /   CLI   /   TUI"/></a>
   <a href="https://github.com/FelipeSrutkoske/Ygg"><img src="./assets/ygg.svg" width="360" alt="Ygg — Terminal Git client. Review syntax-highlighted diffs and stage changes inside the terminal. Go   /   Git   /   TUI"/></a>
 </p>
 <p align="center">
